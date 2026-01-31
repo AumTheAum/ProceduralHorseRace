@@ -44,3 +44,13 @@ constant int TRACK-LENGTH
         else:
             print a dot
 '''
+
+## isWinner()
+'''
+    given horseNum and horse array
+    result = false
+    if this horse's position += track-length
+        result = true
+        print horseNum is the winner
+    return result
+'''
