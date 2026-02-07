@@ -1,0 +1,43 @@
+#include <iostream>
+#include <cstdlib>
+#include <ctime>
+
+void advance(int horseNum, int* horses);
+void printLane(int horseNum, int* horses);
+bool isWinner(int horseNum, int*horses);
+    
+const  int NUM_HORSES = 5;
+const int TRACK_LENGTH = 15;
+
+int main() {
+    std::cout << "Horse race game " << std:: endl;
+    srand(time(NULL));
+    int horses[NUM_HORSES] = {0, 0, 0, 0, 0};
+    
+    bool keepGoing = true;
+    while(keepGoing){
+        for (int horses[NUM_HORSES]){
+            
+        void printLane(int horseNum, int* horses){
+            for (int i = 0; i < TRACK_LENGTH; i++){
+                if (i == horses[horseNum]){
+                    std::cout << horseNum;
+                } else {
+                    std::cout << ".";
+                }
+            }
+            std::cout << std::endl;
+        }
+    
+        void advance(int horseNum, int* horses){
+            int coin = rand() % 2;
+            horses[horseNum] += coin;
+        }
+        if (i == )
+        bool isWinner(int horseNum, int* horses){
+            
+            
+        }
+        return 0;
+    }
+}
